@@ -21,12 +21,13 @@ pip install pytest
 
 Daha sonra testleri proje dizininin kök klasöründen şu komutla çalıştırabilirsiniz:
 ```bash
-pytest
+("54 54Sakarya En Büyük Sakaryaspor Sapancaspor Buraya Buraya Haydi Sapanca Buraya")
+
 ```
 
 ## ✍️ Yazar
 
 Kodland
-
+Çınar Efe Çetiner
 
 deneme
