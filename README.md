@@ -25,8 +25,6 @@ pytest
 ```
 
 ## ✍️ Yazar
+Öğrenci
 
-Kodland
-
-
-deneme
+Bu uygulama Kodland Kursuna aittir.
