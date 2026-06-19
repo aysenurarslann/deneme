@@ -22,7 +22,9 @@ pip install pytest
 Daha sonra testleri proje dizininin kök klasöründen şu komutla çalıştırabilirsiniz:
 ```bash
 pytest
-```
+
+I hate tomatoes
+
 
 ## ✍️ Yazar
 
